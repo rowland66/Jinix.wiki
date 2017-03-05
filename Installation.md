@@ -8,6 +8,7 @@ To give Jinix a quick test drive. A precompiled distribution is available here. 
 
 #A Quick Spin
 Jinix's features are still limited, but if you are familiar with a Unix shell, Jinix should be familiar. Try the following:
+
 1. Type 'pwd' <ENTER> to display the current working directory. It should be '/home'
 1. Type 'ls' <ENTER> to display the contents of the current working directory.
 1. Type 'cat FirstFile.txt' <ENTER> to display the contents of a file.
