@@ -22,5 +22,8 @@ The easiest way to begin is install the precompiled distribution described in Qu
 
 Begin by using git clone the following repos in your installation directory. The directory URL's are:
 
-*`https://github.com/rowland66/Jinix.git`
-* 
+* `https://github.com/rowland66/Jinix.git`
+* `https://github.com/rowland66/CoreTranslators.git`
+* `https://github.com/rowland66/CoreUtilities.git`
+
+These are the only repos that you absolutely need. 
