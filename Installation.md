@@ -28,4 +28,21 @@ Begin by using git clone the following repos in your installation directory. The
 * `https://github.com/rowland66/CoreTranslators.git`
 * `https://github.com/rowland66/CoreUtilities.git`
 
-These are the only repos that you absolutely need. 
+These are the only repos that you absolutely need. For additional features, you can pull these additional repos:
+
+* https://github.com/rowland66/KernelLogging.git
+Provides a Jinix kernel log daemon that retrieves kernel log records from the kernel LogServer and writes them to a file.
+
+* https://github.com/rowland66/Translators.git
+Extra Jinix translators. Currently on a simple time translator is available as a demonstration.
+
+* https://github.com/rowland66/sshd.git
+A Jinix version of Apache MINA ssh server. A wrapper around the MINA ssh server that support remote access to Jinix using ssh.
+
+I am not going to explain the build process in detail. A Java developer with some basic knowledge should be able figure it out. Instead, I am going to point out some useful information that describes the structure of the Jinix software and should prove useful in building a system from the source.
+
+* The Jinix repository is the core of Jinix kernel and must be built first. The build order for the modules in the Jinix repos is ServerInterfaces, ProgrammingInterface and then all the rest in any order. 
+* The Jinix repository classes should be packaged with one jar file for each module. All of the jar files should be put in the lib directory in the Jinix installation directory. 
+* The CoreTranslators repository contains three translators that are tightly related to the Jinix kernel. There are no build dependencies between the translators, and each should be packaged as an executable jar using the provided manifest and put into the root/bin directory in the Jinix installation directory.
+* The jar for the NativeFileSystem module should be copied to the lib directory in the Jinix installation directory. It is a translator that can be used from the root/bin directory, but also serves as the bootstrap file system as must be loaded by the Jinix kernel when it starts up. It is the only jar from outside the Jinix repository that goes in the lib directory.
+* The CoreUtilities repository contains many Jinix utility programs. The code is organized as a separate module for each utility. Most of the utilties depend on cli-commons for command line parsing, and some of the modules depend on the glob-utils module. The utilities also depend on the ServerInterfaces and ProgrammingInterface jars provided by the Jinix kernel and available in the lib directory. The jars built for each utility must be executable using the manifest file provided and must be put in the root/bin directory of the Jinix installation directory.
