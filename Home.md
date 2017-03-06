@@ -6,3 +6,5 @@ Jinix is Java based computer operating system that runs on top of the Linux kern
 * [Architecture](./Architecture)
 * [Installation](./Installation)
 * [Features](./Features)
+
+After exploring the content available here, if Jinix seems interesting and you have a desire to contribute, please feel free to contact me at rowls66@gmail.com.
