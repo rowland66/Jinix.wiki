@@ -1,3 +1,5 @@
-Overview
-History/Origins
-Installation
+[Overview](./Home)
+
+[History/Origins](./History)
+
+[Installation](./Installation)
