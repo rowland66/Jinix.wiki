@@ -6,7 +6,7 @@ To give Jinix a quick test drive. A precompiled distribution is available here (
 1. Start the Jinix kernel by executing the jinix script (jinix.sh or jinix.cmd) from the installation directory.
 1. Open a second command shell and start a Jinix console by executing the console script. If all is well you should see a simple Jinix shell prompt '>'. Congratulations, Jinix is running.
 
-#A Quick Spin
+#Taking Jinix for a Spin
 Jinix's features are still limited, but if you are familiar with a Unix shell, Jinix should be familiar. Try the following:
 
 1. Type 'pwd' <ENTER> to display the current working directory. It should be '/home'
