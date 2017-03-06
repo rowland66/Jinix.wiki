@@ -24,9 +24,12 @@ The easiest way to begin is install the precompiled distribution described in Qu
 
 Begin by using git clone the following repos in your installation directory. The directory URL's are:
 
-* `https://github.com/rowland66/Jinix.git`
-* `https://github.com/rowland66/CoreTranslators.git`
-* `https://github.com/rowland66/CoreUtilities.git`
+* https://github.com/rowland66/Jinix.git 
+The Jinix kernel. Provides the primary server and interfaces that constitute the Jinix OS.
+* https://github.com/rowland66/CoreTranslators.git
+Core OS functionality that is implemented outside the kernel as translators, but is critical to system operation.
+* https://github.com/rowland66/CoreUtilities.git
+The core utility programs that constitute the Jinix OS. Very similar to the Unix core utilities. 
 
 These are the only repos that you absolutely need. For additional features, you can pull these additional repos:
 
