@@ -1,5 +1,5 @@
 [Overview](./Home)
 
-[History/Origins](./History)
+[History/Origins](./Jinix History)
 
 [Installation](./Installation)
